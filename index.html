@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ayúdanos a construir el Ambi Waska · ASOINSUÑA · Pueblo Inga</title>
+  <meta name="description" content="Ayúdanos a construir un espacio propio donde el pueblo Inga pueda vivenciar su espiritualidad, fortalecer su medicina ancestral y enraizar sus conocimientos en las nuevas generaciones.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ayúdanos a construir el Ambi Waska: preservar el legado espiritual y de sanación del pueblo Inga">
+  <meta property="og:description" content="Ayúdanos a construir un espacio propio donde el pueblo Inga pueda vivenciar su espiritualidad, fortalecer su medicina ancestral y enraizar sus conocimientos en las nuevas generaciones.">
+  <meta property="og:image" content="https://solucionesdgt.github.io/ambi_tambu/assets/images/render-perspectiva.jpg">
+  <meta property="og:url" content="https://solucionesdgt.github.io/ambi_tambu/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2318402F'/%3E%3Cpath d='M9 22c0-8 6-13 14-13-1 8-6 13-14 13z' fill='%23CDF5A0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<!--
+  Ambi Waska · maqueta de la campaña en GoFundMe (versión 4)
+  Muestra la campaña tal como se puede publicar en GoFundMe: título, imágenes
+  (portada y galería), panel de donación e historia solo con títulos y párrafos.
+  Es una maqueta independiente: no es GoFundMe, no usa su marca y no recibe pagos.
+
+  La historia en español está en este archivo; la versión en inglés, en script.js.
+  Ambas son el mismo texto del archivo historia-gofundme-ambi-waska.txt.
+-->
+<body class="show-pending">
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <div class="mock-banner" role="note">
+    <span data-i18n="banner"><strong>Maqueta independiente de GoFundMe.</strong> Muestra cómo se verá la campaña publicada. No es la plataforma oficial y no recibe donaciones.</span>
+    <button type="button" class="banner-link js-guide" data-i18n="guide.bannerBtn">Copiar textos para GoFundMe</button>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="header-spacer"></div>
+      <a class="brand" href="#inicio" aria-label="Ambi Waska, inicio">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="16" fill="#18402F"/>
+          <path d="M9 22c0-8 6-13 14-13-1 8-6 13-14 13z" fill="#CDF5A0"/>
+          <path d="M10 21c3-3 6-6 10-9" stroke="#18402F" stroke-width="1.4" fill="none"/>
+        </svg>
+        <span>Ambi Waska</span>
+      </a>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="btn-pill js-share" type="button" data-i18n="btn.share">Compartir</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="page" id="inicio">
+      <h1 class="campaign-title" data-i18n="title">Ayúdanos a construir el Ambi Waska: preservar el legado espiritual y de sanación del pueblo Inga</h1>
+
+      <div class="campaign-grid">
+        <!-- Portada y galería -->
+        <div class="campaign-media">
+          <div class="carousel" aria-roledescription="carrusel" aria-label="Imágenes de la campaña">
+            <button class="carousel-stage" type="button" id="carousel-open" aria-label="Ampliar imagen">
+              <img id="carousel-img" src="assets/images/render-perspectiva.jpg"
+                   alt="Representación de la casa del Ambi Waska, con techo de palma y muros de piedra, en un claro con árboles" width="1600" height="900">
+            </button>
+            <div class="carousel-dots" id="carousel-dots"></div>
+            <div class="carousel-arrows">
+              <button type="button" class="arrow arrow--light" data-step="-1" aria-label="Imagen anterior">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+              </button>
+              <button type="button" class="arrow arrow--dark" data-step="1" aria-label="Imagen siguiente">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="org-line">
+            <span class="avatar avatar--sm" aria-hidden="true">US</span>
+            <p data-i18n="orgLine"><strong>Persona aliada en Estados Unidos</strong> para <strong>Asociación Indígena "Suma Ñambi" (ASOINSUÑA)</strong></p>
+          </div>
+        </div>
+
+        <!-- Panel de donación -->
+        <aside class="donate-aside" id="donar" aria-label="Panel de donación">
+          <div class="donate-card">
+            <div class="raised-row">
+              <div class="ring" id="ring" role="img" aria-label="0 % de la meta">
+                <svg viewBox="0 0 44 44" aria-hidden="true">
+                  <circle cx="22" cy="22" r="19" class="ring-track"/>
+                  <circle cx="22" cy="22" r="19" class="ring-fill" id="ring-fill"/>
+                </svg>
+                <span id="ring-text">0%</span>
+              </div>
+              <div>
+                <p class="raised-label" data-i18n="panel.raised">Se recaudaron</p>
+                <p class="raised-amount" id="raised-amount">$0</p>
+                <p class="raised-goal" id="raised-goal"></p>
+                <p class="raised-count" id="raised-count"></p>
+              </div>
+            </div>
+            <button class="btn btn-donate js-donate" type="button" data-i18n="btn.donate">Donar ahora</button>
+            <button class="btn btn-share js-share" type="button" data-i18n="btn.shareFull">Compartir</button>
+            <div class="trend-row">
+              <span class="trend-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg>
+              </span>
+              <span id="trend-text"></span>
+            </div>
+            <ul class="donor-list" id="donor-list"></ul>
+            <div class="card-buttons">
+              <button type="button" class="btn-outline-sm" disabled data-i18n="btn.seeAll">Ver todo</button>
+              <button type="button" class="btn-outline-sm" disabled data-i18n="btn.seeTop">☆ Ver destacadas</button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Historia: solo títulos y párrafos, igual que en GoFundMe -->
+        <article class="story story--plain" id="historia">
+          <div data-i18n="story.body">
+            <p>Ayúdanos a construir un espacio propio donde el pueblo Inga pueda vivenciar su espiritualidad, fortalecer su medicina ancestral y enraizar sus conocimientos en las nuevas generaciones.</p>
+            <h3>QUIÉNES SOMOS</h3>
+            <p>Somos el pueblo Inga del sector de Guineo, en Villagarzón, Putumayo (Colombia), organizados en la Asociación Indígena "Suma Ñambi" (ASOINSUÑA). Queremos construir el Ambi Waska: una casa propia y digna para vivir nuestra espiritualidad y nuestra medicina ancestral, y para enseñarla a nuestros hijos y nietos.</p>
+            <h3>POR QUÉ LO NECESITAMOS</h3>
+            <p>Desde siempre, nuestros sabedores y sabedoras han guardado el conocimiento de las plantas, los cantos y las formas de armonizarnos con la vida. Ese saber se enseña de palabra y con la práctica, de mayores a jóvenes.</p>
+            <p>Hoy lo hacemos en espacios improvisados, pequeños y expuestos, sin el silencio, la privacidad y el respeto que la medicina pide. En Guineo no existe un lugar destinado solo a esto.</p>
+            <p>Muchos de nuestros sabedores son personas mayores. Las familias se han dispersado, los jóvenes se alejan de sus raíces y hemos perdido lugares sagrados. Sin un lugar para enseñar, parte de este saber puede irse con quienes hoy lo cuidan.</p>
+            <p>Nuestro territorio ha vivido violencia y división. Queremos que esta casa sea también un lugar de encuentro, reconciliación y sanación colectiva.</p>
+            <h3>¿QUÉ ES EL AMBI WASKA (YAGÉ-CHAGRO)?</h3>
+            <p>Para el pueblo Inga, el Yagé-Chagro no es solo una planta ni solo un lugar. Es un sistema de medicina y espiritualidad que cuida el cuerpo, la mente y el espíritu, y que busca el buen vivir, el sumak kawsay, en equilibrio con la naturaleza.</p>
+            <p>Nace de plantas que la comunidad siembra y cuida en su chagra: el bejuco de yagé, que los ingas llaman ambi waska, el chagro y otras plantas de limpieza y armonización. Lo guían los taitas, las mamas y los sabedores, que aprendieron de sus mayores con la palabra y la práctica.</p>
+            <p>Alrededor de esta medicina la comunidad sana, enseña a sus jóvenes, resuelve conflictos y se reúne. No reemplaza la medicina occidental: la complementa, desde la propia forma de entender la salud.</p>
+            <p>Practicar y transmitir esta medicina es un derecho reconocido por la Constitución de Colombia, el Convenio 169 de la OIT y la Declaración de las Naciones Unidas sobre los Derechos de los Pueblos Indígenas.</p>
+            <h3>QUÉ VAMOS A CONSTRUIR</h3>
+            <p>La casa principal de la medicina (ambi tambú), el espacio ceremonial. Espacios para preparar plantas medicinales, descansar, cocinar, reunirnos y guardar los insumos sagrados. Un entorno cuidado: cercado sagrado, chagra de plantas medicinales y especies nativas, caminos y señalización en nuestra lengua. Muebles y utensilios para las prácticas.</p>
+            <p>Todo se diseña con los mayores, los sabedores y la comunidad, según nuestros usos y costumbres. Las imágenes de la casa en esta campaña son representaciones arquitectónicas preliminares, no el diseño definitivo.</p>
+            <h3>OBJETIVOS DEL PROYECTO</h3>
+            <p>Queremos construir y poner en funcionamiento el Ambi Waska (Yagé-Chagro) como centro de preservación, práctica y transmisión del legado cultural y medicinal del pueblo Inga del sector de Guineo, fortaleciendo nuestra identidad, nuestro sistema de salud propia y el respeto a nuestro territorio.</p>
+            <p>Recuperar y preservar los conocimientos, prácticas y saberes de la medicina ancestral y la espiritualidad Inga, documentando el legado de los sabios y sabias de la comunidad.</p>
+            <p>Construir y adecuar el Yagé-Chagro como espacio sagrado y funcional para ceremonias, atenciones médicas ancestrales y encuentros comunitarios.</p>
+            <p>Fortalecer la transmisión del saber entre generaciones con talleres, reuniones y actividades para las niñas, niños y jóvenes de Guineo.</p>
+            <p>Promover el reconocimiento y respeto del sistema de salud y espiritualidad propio del pueblo Inga, erradicando el estigma y valorando la diversidad cultural.</p>
+            <p>Fortalecer el tejido social y la convivencia comunitaria, con el espacio como lugar de encuentro, sanación colectiva y resolución pacífica de conflictos.</p>
+            <p>Establecer prácticas de armonía con la naturaleza, vinculando el uso del espacio al cuidado del territorio, conforme a la cosmovisión Inga.</p>
+            <h3>CUÁNTO CUESTA EL PROYECTO</h3>
+            <p>La meta de esta campaña es el presupuesto completo del proyecto: COP 2.564.656.710, unos US$706,344 con una tasa de 1 USD = 3.630,89 COP (27 de noviembre de 2026). El valor en dólares es orientativo y puede variar según el tipo de cambio, las comisiones y los costos de transferencia.</p>
+            <h3>CÓMO SE UTILIZARÁN LOS APORTES</h3>
+            <p>Es una sola campaña con la meta completa. Los siete componentes del presupuesto son también las siete etapas que informaremos, cada una con la evidencia que permite verificarla. Ninguna etapa se ha ejecutado todavía.</p>
+            <p>1. Compra del terreno: COP 450.000.000 (17,5 %, unos US$123,937). Tres hectáreas en el sector de Guineo, donde se levantará el espacio. Evidencia: escritura del terreno a nombre de ASOINSUÑA.</p>
+            <p>2. Diseño: COP 35.000.000 (1,4 %, unos US$9,640). Diseño participativo con mayores, sabedores y comunidad, según usos y costumbres. Evidencia: planos y memorias del diseño.</p>
+            <p>3. Limpieza y preparación: COP 60.000.000 (2,3 %, unos US$16,525). Limpieza y explanación del terreno, según usos y costumbres del pueblo Inga. Evidencia: registro fotográfico y acta de recibido.</p>
+            <p>4. Construcción del espacio principal Ambi Tambú: COP 819.639.710 (32,0 %, unos US$225,741). La casa ceremonial, corazón del Yagé-Chagro. Evidencia: registro fotográfico secuencial, bitácora de obra y acta de entrega.</p>
+            <p>5. Construcción de áreas complementarias: COP 989.387.000 (38,6 %, unos US$272,492). Espacios para preparar plantas medicinales, descansar, preparar alimentos, reunirse y guardar los insumos sagrados. Evidencia: registro fotográfico secuencial, bitácora de obra y acta de entrega.</p>
+            <p>6. Adecuación y embellecimiento del entorno: COP 135.000.000 (5,3 %, unos US$37,181). Cercado sagrado, siembra de plantas medicinales y especies nativas, caminos y señalización cultural. Evidencia: registro fotográfico y acta de recibido.</p>
+            <p>7. Dotación: COP 75.630.000 (2,9 %, unos US$20,830). Mobiliario, utensilios y elementos para las prácticas espirituales y medicinales. Evidencia: acta de recibido y registro fotográfico.</p>
+            <p>Total: COP 2.564.656.710 (unos US$706,344).</p>
+            <h3>QUIÉN ADMINISTRA EL RECAUDO</h3>
+            <p>Esta campaña la organiza una persona aliada de confianza que reside en Estados Unidos. Ella crea y gestiona la campaña y recibe los fondos a través de GoFundMe, si cumple todos los requisitos de la plataforma.</p>
+            <p>ASOINSUÑA lidera el proyecto en Colombia junto con sus autoridades, taitas y mamas. La asociación recibe los recursos, ejecuta el gasto con aprobación de la asamblea e informa sobre su uso.</p>
+            <h3>CÓMO LLEGARÁN LAS DONACIONES A COLOMBIA</h3>
+            <p>GoFundMe no envía los fondos directamente a una cuenta en Colombia. Por eso la campaña la gestiona una persona aliada en Estados Unidos.</p>
+            <p>La persona organizadora recibe los fondos a través de GoFundMe y los transfiere a ASOINSUÑA por una ruta documentada. En cada envío se registran las comisiones de la plataforma, los costos de transferencia y las diferencias cambiarias. ASOINSUÑA informará la recepción de cada transferencia y el uso de los recursos.</p>
+            <h3>TRANSPARENCIA</h3>
+            <p>Los fondos financian terreno, diseño, construcción, adecuación y dotación del espacio comunitario. Ninguna donación es un pago por ceremonias, por la adquisición de sustancias ni por experiencias relacionadas con el yagé.</p>
+            <p>La obra se seguirá con mingas de evaluación al inicio, a la mitad y al cierre, una bitácora semanal de obra y listados de asistencia. Cada etapa se informará con facturas, recibos, fotos y actas.</p>
+            <h3>INFORMACIÓN IMPORTANTE</h3>
+            <p>Esta campaña no es turística ni comercial. No ofrece ceremonias, retiros ni visitas a cambio de aportes, y no financia la compra ni la venta de remedio. Las plantas las sembramos y cuidamos nosotros, en nuestra propia chagra.</p>
+            <h3>CÓMO CONOCERÁS LOS AVANCES</h3>
+            <p>Cada dos semanas publicaremos una actualización con una foto, el avance y lo recaudado. Con cada transferencia a Colombia contaremos el monto que recibió ASOINSUÑA y los costos registrados. Al cerrar cada etapa compartiremos la evidencia que permite verificarla.</p>
+            <h3>CADA APORTE CUENTA</h3>
+            <p>No importa si puedes donar 5, 10 o 20 dólares. Cada aporte nos acerca un paso más a levantar el Ambi Waska.</p>
+            <p>Y si no puedes donar, por favor comparte esta campaña con tres personas que respeten a los pueblos indígenas, la naturaleza o la medicina tradicional. Nunca se sabe quién podría verla y decidir ayudar.</p>
+            <p>Con tu apoyo, nuestros mayores sabrán que no están solos y que su saber importa más allá de nuestro territorio.</p>
+            <h3>GRACIAS</h3>
+            <p>Que el buen vivir, el sumak kawsay, nos acompañe a todos.</p>
+            <p>Con gratitud,<br>El pueblo Inga de Guineo y ASOINSUÑA</p>
+          </div>
+
+          <div class="story-actions">
+            <button class="btn btn-donate js-donate" type="button" data-i18n="btn.donate">Donar ahora</button>
+            <button class="btn btn-ghost js-share" type="button" data-i18n="btn.shareFull">Compartir</button>
+          </div>
+
+          <!-- Secciones que la plataforma agrega sola -->
+          <section class="block" id="organizador">
+            <h2 data-i18n="org.title">Organizador</h2>
+            <div class="org-cards">
+              <div class="org-card">
+                <span class="avatar" aria-hidden="true">US</span>
+                <div>
+                  <p class="org-name" data-i18n="org.organizerName">Persona aliada</p>
+                  <p class="muted small" data-i18n="org.organizerRole">Organizador · Estados Unidos</p>
+                </div>
+              </div>
+              <div class="org-arrow" aria-hidden="true">→</div>
+              <div class="org-card">
+                <span class="avatar avatar--org" aria-hidden="true">AS</span>
+                <div>
+                  <p class="org-name">ASOINSUÑA</p>
+                  <p class="muted small" data-i18n="org.beneficiaryRole">Beneficiario · Villagarzón, Putumayo, Colombia</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="block" id="novedades">
+            <h2><span data-i18n="updates.title">Actualizaciones</span> <span class="count">(0)</span></h2>
+            <p class="muted" data-i18n="updates.empty">Aquí aparecerán las actualizaciones cuando la campaña esté publicada.</p>
+          </section>
+
+          <section class="block" id="apoyo">
+            <h2><span data-i18n="support.title">Palabras de apoyo</span> <span class="count">(0)</span></h2>
+            <p class="muted" data-i18n="support.empty">Aquí aparecerán los mensajes de las personas que donen.</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Ambi Waska</p>
+      <p data-i18n="footer.org">Asociación Indígena "Suma Ñambi" – ASOINSUÑA · NIT 901959498-9 · Guineo, Villagarzón, Putumayo, Colombia · <a href="mailto:atunsamay@gmail.com">atunsamay@gmail.com</a></p>
+      <p class="small muted" data-i18n="footer.mock">Esta página es una maqueta independiente: no es GoFundMe ni está afiliada a ninguna plataforma de recaudación.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobile-cta">
+    <button class="btn btn-share btn-sm js-share" type="button" data-i18n="btn.shareFull">Compartir</button>
+    <button class="btn btn-donate btn-sm js-donate" type="button" data-i18n="btn.donate">Donar ahora</button>
+  </div>
+
+  <!-- Textos para copiar en GoFundMe -->
+  <dialog class="drawer" id="guide" aria-labelledby="guide-title">
+    <div class="drawer-inner">
+      <button class="close-x" type="button" id="guide-close" aria-label="Cerrar">×</button>
+      <h2 id="guide-title" data-i18n="guide.title">Textos e imágenes para GoFundMe</h2>
+      <p class="muted small" data-i18n="guide.lead">Copia cada texto y pégalo en el campo indicado. Cambia ES/EN arriba para copiar la otra versión.</p>
+      <ol class="guide-list" id="guide-list"></ol>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="donate-dialog" aria-labelledby="donate-title">
+    <div class="modal-inner">
+      <button class="close-x" type="button" id="donate-close" aria-label="Cerrar">×</button>
+      <h2 id="donate-title" data-i18n="modal.title">Donar al Ambi Waska</h2>
+      <div id="donate-body"></div>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visor de imágenes">
+    <button class="close-x close-x--light" type="button" id="lightbox-close" aria-label="Cerrar">×</button>
+    <button class="lb-nav prev" type="button" data-step="-1" aria-label="Anterior">‹</button>
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lb-nav next" type="button" data-step="1" aria-label="Siguiente">›</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
